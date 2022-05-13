@@ -1,3 +1,6 @@
+# Preface
+Thanks for reding the process I took to get to my final outcome. I have opted to hyperlink all pictures, videos, and references in the text as to keep a sleek look.
+
 # Initial Ideas
 The story of the S.S Tubskimmer began with the idea of not making a boat at all in the first place. Originally my project design since the midterms was a toy firetruck, which would have been able to drive and shoot water. As time passed and deadlines creeped closer I had to do away with the idea as the raw materials needed were no longer available to me; I had used all my cardboard for the group project, and later would find out I did not own a relay to power the 12V water pump. 
      Sitting amongst my pile of electronics I looked out the window at the pond near me and inspiration struck. I could make a boat, so I immediately got to work on my design. The boat would be driven by a single motor with fins attached to the end. Some of the main components I used in this build were sourced from an old two-wheeled robot kit I purchased for ECE471. 
