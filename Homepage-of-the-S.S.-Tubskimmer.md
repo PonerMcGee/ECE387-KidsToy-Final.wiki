@@ -1,1 +1,1 @@
-**Welcome to my ECE387 Final Project, a toy boat**
+# **Welcome to my ECE387 Final Project, a toy boat.**
